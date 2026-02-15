@@ -1,0 +1,10 @@
+# Core dependencies
+numpy>=1.21.0
+scipy>=1.7.0
+sounddevice>=0.4.4
+
+# Visualization (optional - can run headless)
+matplotlib>=3.4.0
+
+# For development only
+pytest>=6.0.0
